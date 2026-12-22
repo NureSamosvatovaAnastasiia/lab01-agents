@@ -1,0 +1,51 @@
+{
+  "goal": "Порівняй Extract Method, Move Method і Introduce Parameter Object",
+  "model": "gemini-3.5-flash-lite",
+  "stop_reason": "finish",
+  "steps": 4,
+  "llm_calls": 5,
+  "seconds": 23.32,
+  "final_answer": "Extract Method (Extract Function) виносить фрагмент коду в окрему функцію для розмежування наміру та реалізації; Move Method (Move Function) переносить функцію до більш відповідного контексту для покращення модульності; Introduce Parameter Object замінює групу пов'язаних параметрів єдиним об'єктом, скорочуючи сигнатури та роблячи зв'язок даних явним.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "extract-method"
+      },
+      "decision_summary": "Потрібно отримати інформацію про техніку Extract Method.",
+      "observation": "extract-method: Extract Method (у 2-му виданні Extract Function): фрагмент коду виносять в окрему функцію, назва якої пояснює його призначення. Це відокремлює намір коду від реалізації.",
+      "seconds": 0.92
+    },
+    {
+      "step": 2,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "move-method"
+      },
+      "decision_summary": "Перевіряю інформацію про рефакторинг Move Method для порівняння.",
+      "observation": "move-method: Move Method (у 2-му виданні Move Function): функцію переносять в інший контекст (клас чи модуль), з елементами якого вона пов'язана тісніше. Це покращує модульність.",
+      "seconds": 21.11
+    },
+    {
+      "step": 3,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "introduce-parameter-object"
+      },
+      "decision_summary": "Отримати інформацію про Introduce Parameter Object для порівняння.",
+      "observation": "introduce-parameter-object: Introduce Parameter Object: групу параметрів, які постійно передають разом, замінюють одним об'єктом. Це скорочує список параметрів і робить зв'язок між даними явним.",
+      "seconds": 0.5
+    },
+    {
+      "step": 4,
+      "action": "finish",
+      "arguments": {
+        "answer": "Extract Method (Extract Function) виносить фрагмент коду в окрему функцію для розмежування наміру та реалізації; Move Method (Move Function) переносить функцію до більш відповідного контексту для покращення модульності; Introduce Parameter Object замінює групу пов'язаних параметрів єдиним об'єктом, скорочуючи сигнатури та роблячи зв'язок даних явним."
+      },
+      "decision_summary": "Усі необхідні рефакторинги перевірено, формулюю підсумкове порівняння українською мовою.",
+      "observation": null,
+      "seconds": 0.79
+    }
+  ]
+}

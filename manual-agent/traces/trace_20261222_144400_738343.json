@@ -1,0 +1,51 @@
+{
+  "goal": "Порівняй Extract Method, Move Method і Introduce Parameter Object",
+  "model": "gemini-3.5-flash-lite",
+  "stop_reason": "finish",
+  "steps": 4,
+  "llm_calls": 6,
+  "seconds": 62.03,
+  "final_answer": "Extract Method виносить фрагмент коду в окрему функцію для розмежування наміру та реалізації; Move Method переносить функцію в інший клас або модуль для покращення модульності; Introduce Parameter Object об'єднує групу пов'язаних параметрів в один об'єкт для скорочення їх списку.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "extract-method"
+      },
+      "decision_summary": "Потрібно отримати інформацію про техніку Extract Method.",
+      "observation": "extract-method: Extract Method (у 2-му виданні Extract Function): фрагмент коду виносять в окрему функцію, назва якої пояснює його призначення. Це відокремлює намір коду від реалізації.",
+      "seconds": 27.04
+    },
+    {
+      "step": 2,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "move-method"
+      },
+      "decision_summary": "Отримання інформації про Move Method для порівняння.",
+      "observation": "move-method: Move Method (у 2-му виданні Move Function): функцію переносять в інший контекст (клас чи модуль), з елементами якого вона пов'язана тісніше. Це покращує модульність.",
+      "seconds": 6.47
+    },
+    {
+      "step": 3,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "introduce-parameter-object"
+      },
+      "decision_summary": "Потрібно отримати інформацію про Introduce Parameter Object для завершення порівняння.",
+      "observation": "introduce-parameter-object: Introduce Parameter Object: групу параметрів, які постійно передають разом, замінюють одним об'єктом. Це скорочує список параметрів і робить зв'язок між даними явним.",
+      "seconds": 7.01
+    },
+    {
+      "step": 4,
+      "action": "finish",
+      "arguments": {
+        "answer": "Extract Method виносить фрагмент коду в окрему функцію для розмежування наміру та реалізації; Move Method переносить функцію в інший клас або модуль для покращення модульності; Introduce Parameter Object об'єднує групу пов'язаних параметрів в один об'єкт для скорочення їх списку."
+      },
+      "decision_summary": "Маю всю необхідну перевірену інформацію про всі три рефакторинги, тому формую фінальну відповідь українською мовою.",
+      "observation": null,
+      "seconds": 21.52
+    }
+  ]
+}

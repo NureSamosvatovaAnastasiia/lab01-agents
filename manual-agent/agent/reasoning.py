@@ -11,7 +11,7 @@ from .errors import DecisionError, LLMError
 
 load_dotenv()
 
-MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
+MODEL = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
 AGENT_INSTRUCTION = """
 You are the decision component of a small educational AI agent about

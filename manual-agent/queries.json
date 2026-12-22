@@ -1,0 +1,7 @@
+[
+  {"type": "A", "query": "Розкажи про Rename Variable"},
+  {"type": "B", "query": "Порівняй Extract Method і Inline Method"},
+  {"type": "C", "query": "Порівняй Extract Method, Move Method і Introduce Parameter Object"},
+  {"type": "D", "query": "Опиши рефакторинг Extract Class"},
+  {"type": "E", "query": "Що таке рефакторинг?"}
+]

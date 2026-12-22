@@ -1,0 +1,41 @@
+{
+  "goal": "Порівняй Extract Method і Inline Method",
+  "model": "gemini-3.5-flash-lite",
+  "stop_reason": "finish",
+  "steps": 3,
+  "llm_calls": 3,
+  "seconds": 14.97,
+  "final_answer": "Extract Method (виділення методу) переносить фрагмент коду в окрему функцію для роз'яснення його призначення, тоді як Inline Method (вбудовування методу) робить протилежне — замінює виклик функції її тілом, коли назва і тіло є рівнозначними за зрозумілістю.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "extract-method"
+      },
+      "decision_summary": "Потрібно отримати інформацію про техніку Extract Method.",
+      "observation": "extract-method: Extract Method (у 2-му виданні Extract Function): фрагмент коду виносять в окрему функцію, назва якої пояснює його призначення. Це відокремлює намір коду від реалізації.",
+      "seconds": 0.88
+    },
+    {
+      "step": 2,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "inline-method"
+      },
+      "decision_summary": "Потрібно отримати інформацію про рефакторинг Inline Method для порівняння.",
+      "observation": "inline-method: Inline Method (у 2-му виданні Inline Function): виклик функції замінюють її тілом, а саму функцію видаляють. Застосовують, коли тіло так само зрозуміле, як назва, або непряма адресація зайва.",
+      "seconds": 7.19
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "Extract Method (виділення методу) переносить фрагмент коду в окрему функцію для роз'яснення його призначення, тоді як Inline Method (вбудовування методу) робить протилежне — замінює виклик функції її тілом, коли назва і тіло є рівнозначними за зрозумілістю."
+      },
+      "decision_summary": "Маємо перевірену інформацію про обидва рефакторинги, тому можна сформувати фінальне порівняння українською мовою.",
+      "observation": null,
+      "seconds": 6.9
+    }
+  ]
+}

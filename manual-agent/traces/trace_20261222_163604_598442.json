@@ -1,0 +1,41 @@
+{
+  "goal": "Порівняй Extract Method і Inline Method",
+  "model": "gemini-3.5-flash-lite",
+  "stop_reason": "finish",
+  "steps": 3,
+  "llm_calls": 3,
+  "seconds": 29.9,
+  "final_answer": "Extract Method виносить фрагмент коду в окрему функцію для пояснення його призначення та відокремлення наміру від реалізації, тоді як Inline Method виконує протидію — замінює виклик функції її тілом і видаляє саму функцію, коли вона є зайвою чи такою ж зрозумілою, як її назва.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "extract-method"
+      },
+      "decision_summary": "Отримати інформацію про техніку Extract Method для порівняння.",
+      "observation": "extract-method: Extract Method (у 2-му виданні Extract Function): фрагмент коду виносять в окрему функцію, назва якої пояснює його призначення. Це відокремлює намір коду від реалізації.",
+      "seconds": 8.4
+    },
+    {
+      "step": 2,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "inline-method"
+      },
+      "decision_summary": "Потрібно отримати інформацію про Inline Method для порівняння з Extract Method.",
+      "observation": "inline-method: Inline Method (у 2-му виданні Inline Function): виклик функції замінюють її тілом, а саму функцію видаляють. Застосовують, коли тіло так само зрозуміле, як назва, або непряма адресація зайва.",
+      "seconds": 12.96
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "Extract Method виносить фрагмент коду в окрему функцію для пояснення його призначення та відокремлення наміру від реалізації, тоді як Inline Method виконує протидію — замінює виклик функції її тілом і видаляє саму функцію, коли вона є зайвою чи такою ж зрозумілою, як її назва."
+      },
+      "decision_summary": "Зібрані перевірені дані про обидва рефакторинги дозволяють сформувати вичерпне порівняння українською мовою.",
+      "observation": null,
+      "seconds": 8.54
+    }
+  ]
+}
