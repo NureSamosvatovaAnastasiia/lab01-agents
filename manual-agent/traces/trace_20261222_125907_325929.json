@@ -1,0 +1,31 @@
+{
+  "goal": "Опиши рефакторинг Extract Class",
+  "model": "gemini-3.5-flash-lite",
+  "stop_reason": "finish",
+  "steps": 2,
+  "llm_calls": 2,
+  "seconds": 2.71,
+  "final_answer": "Нажаль, верифіковані дані про рефакторинг Extract Class відсутні.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "extract-class"
+      },
+      "decision_summary": "Need verified information about the Extract Class refactoring to describe it.",
+      "observation": "NOT_FOUND: no verified information about 'extract-class'.",
+      "seconds": 1.55
+    },
+    {
+      "step": 2,
+      "action": "finish",
+      "arguments": {
+        "answer": "Нажаль, верифіковані дані про рефакторинг Extract Class відсутні."
+      },
+      "decision_summary": "Оскільки інформацію про Extract Class не знайдено, завершуємо роботу з відповіддю про відсутність даних.",
+      "observation": null,
+      "seconds": 1.17
+    }
+  ]
+}

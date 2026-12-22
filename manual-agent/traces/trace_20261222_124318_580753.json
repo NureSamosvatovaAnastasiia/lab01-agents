@@ -1,0 +1,41 @@
+{
+  "goal": "Який рефакторинг є оберненим до Extract Method і коли його застосовують?",
+  "model": "gemini-3.5-flash-lite",
+  "stop_reason": "finish",
+  "steps": 3,
+  "llm_calls": 3,
+  "seconds": 3.55,
+  "final_answer": "Оберненим до рефакторингу Extract Method є Inline Method (Inline Function). Його застосовують, коли тіло функції настільки ж зрозуміле, як і її назва, або коли непряма адресація (виклик окремої функції) є зайвою.",
+  "trace": [
+    {
+      "step": 1,
+      "action": "get_inverse_refactoring",
+      "arguments": {
+        "name": "extract-method"
+      },
+      "decision_summary": "I need to find the inverse refactoring for Extract Method.",
+      "observation": "inverse of extract-method: inline-method",
+      "seconds": 2.04
+    },
+    {
+      "step": 2,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "inline-method"
+      },
+      "decision_summary": "I need to look up details for inline-method to explain when it is applied.",
+      "observation": "inline-method: Inline Method (у 2-му виданні Inline Function): виклик функції замінюють її тілом, а саму функцію видаляють. Застосовують, коли тіло так само зрозуміле, як назва, або непряма адресація зайва.",
+      "seconds": 0.6
+    },
+    {
+      "step": 3,
+      "action": "finish",
+      "arguments": {
+        "answer": "Оберненим до рефакторингу Extract Method є Inline Method (Inline Function). Його застосовують, коли тіло функції настільки ж зрозуміле, як і її назва, або коли непряма адресація (виклик окремої функції) є зайвою."
+      },
+      "decision_summary": "Усі необхідні дані отримано, можна формувати остаточну відповідь українською мовою.",
+      "observation": null,
+      "seconds": 0.92
+    }
+  ]
+}

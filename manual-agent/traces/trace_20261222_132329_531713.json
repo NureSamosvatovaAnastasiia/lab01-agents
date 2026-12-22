@@ -1,0 +1,31 @@
+{
+  "goal": "Порівняй Extract Method, Move Method і Introduce Parameter Object",
+  "model": "gemini-3.5-flash-lite",
+  "stop_reason": "max_steps",
+  "steps": 2,
+  "llm_calls": 2,
+  "seconds": 2.34,
+  "final_answer": "Агент зупинився: вичерпано ліміт кроків (2).",
+  "trace": [
+    {
+      "step": 1,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "extract-method"
+      },
+      "decision_summary": "Потрібно отримати інформацію про техніку Extract Method.",
+      "observation": "extract-method: Extract Method (у 2-му виданні Extract Function): фрагмент коду виносять в окрему функцію, назва якої пояснює його призначення. Це відокремлює намір коду від реалізації.",
+      "seconds": 0.82
+    },
+    {
+      "step": 2,
+      "action": "lookup_refactoring",
+      "arguments": {
+        "name": "move-method"
+      },
+      "decision_summary": "Потрібно отримати інформацію про рефакторинг Move Method для порівняння.",
+      "observation": "move-method: Move Method (у 2-му виданні Move Function): функцію переносять в інший контекст (клас чи модуль), з елементами якого вона пов'язана тісніше. Це покращує модульність.",
+      "seconds": 1.52
+    }
+  ]
+}
